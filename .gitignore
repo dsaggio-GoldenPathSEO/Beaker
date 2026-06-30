@@ -1,0 +1,70 @@
+# Workspace Backup - .gitignore
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Data (client info, leads, tasks)
+customer-tools/data/
+golden-path-seo/data/
+golden-path-seo/**/*.db
+
+# Large website build
+goldenpathseo_website/
+goldenpathseo-final/
+goldenpathseo-simple-final.zip
+goldenpathseo-static.zip
+
+# Archives & CSVs
+*.zip
+*.tar.gz
+*.csv
+
+# Temp scripts
+_*.py
+_*.txt
+_*.json
+temp_*.py
+
+# Temp files
+.tmp_*
+.temp_*
+
+# OpenClaw internals
+.openclaw/
+.clawhub/
+.openclaw-*
+openclaw-workspace-state.json
+
+# Proof/probe files
+.email_proof.txt
+.hex_proof.txt
+
+# Config/batch
+batch.json
+golden_path_seo_context.md
+website_config_template.md
+walter_execution_guide.md
+
+# Agent workspaces (other agents)
+piggy/
+rawlf/
+sam/
+scooter/
+walter/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Runtime logs
+customer-tools/server.log
+customer-tools/server.err
+
+# Model scout runtime data (regenerated each run)
+skills/model-scout/data/

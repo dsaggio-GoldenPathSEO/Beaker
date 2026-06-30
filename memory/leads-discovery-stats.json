@@ -1,0 +1,573 @@
+{
+  "runs": [
+    {
+      "ranAt": "2026-06-17T15:14:23.309Z",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 0,
+          "notes": "Listing section not found"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 0,
+          "notes": "Found 0 business listings"
+        }
+      ],
+      "totalCandidates": 31,
+      "duplicatesSkipped": 1,
+      "newLeadsCount": 26,
+      "totalLeads": 393,
+      "durationMs": 13259
+    },
+    {
+      "ranAt": "2026-06-17T15:16:43.412Z",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 10,
+          "notes": "Found 10 listings"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 43,
+      "duplicatesSkipped": 26,
+      "newLeadsCount": 5,
+      "totalLeads": 398,
+      "durationMs": 2613
+    },
+    {
+      "ranAt": "2026-06-17T13:55:43.344269",
+      "type": "gbp-discovery",
+      "newLeadsCount": 10,
+      "totalLeads": 408,
+      "perCategory": [
+        {
+          "category": "Handyman",
+          "total": 40,
+          "no_website": 9,
+          "basic_presence": 2,
+          "full_site": 29,
+          "skipped": 0
+        }
+      ]
+    },
+    {
+      "ranAt": "2026-06-17T16:00:07.090941",
+      "type": "gbp-discovery",
+      "newLeadsCount": 180,
+      "totalLeads": 588,
+      "perCategory": [
+        {
+          "category": "Roofing",
+          "total": 40,
+          "no_website": 3,
+          "basic_presence": 0,
+          "full_site": 37,
+          "skipped": 0
+        },
+        {
+          "category": "Plumber",
+          "total": 40,
+          "no_website": 3,
+          "basic_presence": 1,
+          "full_site": 36,
+          "skipped": 0
+        },
+        {
+          "category": "HVAC",
+          "total": 40,
+          "no_website": 5,
+          "basic_presence": 1,
+          "full_site": 34,
+          "skipped": 0
+        },
+        {
+          "category": "Electrician",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 1,
+          "full_site": 31,
+          "skipped": 2
+        },
+        {
+          "category": "Tree Service",
+          "total": 40,
+          "no_website": 12,
+          "basic_presence": 1,
+          "full_site": 26,
+          "skipped": 1
+        },
+        {
+          "category": "Landscaping",
+          "total": 40,
+          "no_website": 2,
+          "basic_presence": 2,
+          "full_site": 36,
+          "skipped": 0
+        },
+        {
+          "category": "Concrete Contractor",
+          "total": 40,
+          "no_website": 10,
+          "basic_presence": 0,
+          "full_site": 29,
+          "skipped": 1
+        },
+        {
+          "category": "Excavation",
+          "total": 40,
+          "no_website": 13,
+          "basic_presence": 0,
+          "full_site": 26,
+          "skipped": 1
+        },
+        {
+          "category": "Septic Service",
+          "total": 40,
+          "no_website": 9,
+          "basic_presence": 0,
+          "full_site": 29,
+          "skipped": 2
+        },
+        {
+          "category": "Painter",
+          "total": 40,
+          "no_website": 7,
+          "basic_presence": 0,
+          "full_site": 33,
+          "skipped": 0
+        },
+        {
+          "category": "Handyman",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 3,
+          "full_site": 31,
+          "skipped": 0
+        },
+        {
+          "category": "Remodeling Contractor",
+          "total": 40,
+          "no_website": 1,
+          "basic_presence": 0,
+          "full_site": 39,
+          "skipped": 0
+        },
+        {
+          "category": "Masonry",
+          "total": 40,
+          "no_website": 15,
+          "basic_presence": 1,
+          "full_site": 24,
+          "skipped": 0
+        },
+        {
+          "category": "Flooring",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 2,
+          "full_site": 32,
+          "skipped": 0
+        },
+        {
+          "category": "Pest Control",
+          "total": 40,
+          "no_website": 2,
+          "basic_presence": 1,
+          "full_site": 36,
+          "skipped": 1
+        },
+        {
+          "category": "Junk Removal",
+          "total": 40,
+          "no_website": 2,
+          "basic_presence": 1,
+          "full_site": 37,
+          "skipped": 0
+        },
+        {
+          "category": "Home Inspector",
+          "total": 40,
+          "no_website": 5,
+          "basic_presence": 0,
+          "full_site": 34,
+          "skipped": 1
+        },
+        {
+          "category": "Cleaning Service",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 1,
+          "full_site": 32,
+          "skipped": 1
+        },
+        {
+          "category": "Lawyer",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 0,
+          "full_site": 32,
+          "skipped": 2
+        },
+        {
+          "category": "Accountant",
+          "total": 40,
+          "no_website": 7,
+          "basic_presence": 0,
+          "full_site": 32,
+          "skipped": 1
+        },
+        {
+          "category": "Bookkeeper",
+          "total": 40,
+          "no_website": 8,
+          "basic_presence": 0,
+          "full_site": 32,
+          "skipped": 0
+        },
+        {
+          "category": "Dentist",
+          "total": 40,
+          "no_website": 3,
+          "basic_presence": 1,
+          "full_site": 36,
+          "skipped": 0
+        },
+        {
+          "category": "Chiropractor",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 0,
+          "full_site": 34,
+          "skipped": 0
+        },
+        {
+          "category": "Veterinarian",
+          "total": 40,
+          "no_website": 0,
+          "basic_presence": 0,
+          "full_site": 40,
+          "skipped": 0
+        },
+        {
+          "category": "Auto Mechanic",
+          "total": 40,
+          "no_website": 15,
+          "basic_presence": 1,
+          "full_site": 23,
+          "skipped": 1
+        },
+        {
+          "category": "Hair Salon",
+          "total": 40,
+          "no_website": 6,
+          "basic_presence": 2,
+          "full_site": 32,
+          "skipped": 0
+        },
+        {
+          "category": "Barber",
+          "total": 40,
+          "no_website": 11,
+          "basic_presence": 2,
+          "full_site": 27,
+          "skipped": 0
+        },
+        {
+          "category": "Real Estate Agent",
+          "total": 40,
+          "no_website": 3,
+          "basic_presence": 0,
+          "full_site": 37,
+          "skipped": 0
+        },
+        {
+          "category": "Lawn Care",
+          "total": 40,
+          "no_website": 3,
+          "basic_presence": 1,
+          "full_site": 35,
+          "skipped": 1
+        }
+      ]
+    },
+    {
+      "ranAt": "2026-06-17T16:41:23.288933",
+      "type": "lead-enrichment",
+      "processed": 71,
+      "enriched": 21,
+      "sourceHits": {
+        "gbp": 22,
+        "geauganews": 0,
+        "listingsus": 0,
+        "bizyab": 0
+      },
+      "remainingNoPhone": 50,
+      "remainingNoEmail": 260,
+      "remainingNoAddress": 0
+    },
+    {
+      "ranAt": "2026-06-17T17:24:53.873782",
+      "type": "email-enrichment",
+      "processed": 260,
+      "emailsFound": 26,
+      "webHits": 0,
+      "googleHits": 34,
+      "remainingNoEmail": 234
+    },
+    {
+      "ranAt": "2026-06-18T12:55:21.326Z",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 10,
+          "notes": "Found 10 listings"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 43,
+      "duplicatesSkipped": 31,
+      "newLeadsCount": 0,
+      "totalLeads": 588,
+      "durationMs": 3755
+    },
+    {
+      "ranAt": "2026-06-19T13:31:47.474Z",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 10,
+          "notes": "Found 10 listings"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 43,
+      "duplicatesSkipped": 31,
+      "newLeadsCount": 0,
+      "totalLeads": 588,
+      "durationMs": 15400
+    },
+    {
+      "ranAt": "2026-06-23T12:00:10.180Z",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 10,
+          "notes": "Found 10 listings"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 43,
+      "duplicatesSkipped": 31,
+      "newLeadsCount": 0,
+      "totalLeads": 588,
+      "durationMs": 2386
+    },
+    {
+      "ranAt": "2026-06-23T23:29:13.967Z",
+      "county": "lake",
+      "countyDisplay": "Lake County, OH",
+      "sources": [
+        {
+          "name": "ListingsUS",
+          "found": 27,
+          "notes": "Found 27 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 29,
+      "duplicatesSkipped": 3,
+      "newLeadsCount": 21,
+      "totalLeads": 609,
+      "durationMs": 32893
+    },
+    {
+      "ranAt": "2026-06-24T13:05:56.803Z",
+      "county": "portage",
+      "countyDisplay": "Portage County, OH",
+      "sources": [
+        {
+          "name": "ListingsUS",
+          "found": 27,
+          "notes": "Found 27 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 29,
+      "duplicatesSkipped": 3,
+      "newLeadsCount": 18,
+      "totalLeads": 627,
+      "durationMs": 21897
+    },
+    {
+      "ranAt": "2026-06-25T13:29:52.772Z",
+      "county": "summit",
+      "countyDisplay": "Summit County, OH",
+      "sources": [
+        {
+          "name": "ListingsUS",
+          "found": 50,
+          "notes": "Found 50 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 52,
+      "duplicatesSkipped": 3,
+      "newLeadsCount": 34,
+      "totalLeads": 661,
+      "durationMs": 47376
+    },
+    {
+      "ranAt": "2026-06-26T20:04:42.892Z",
+      "county": "ashtabula",
+      "countyDisplay": "Ashtabula County, OH",
+      "sources": [
+        {
+          "name": "ListingsUS",
+          "found": 25,
+          "notes": "Found 25 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 27,
+      "duplicatesSkipped": 3,
+      "newLeadsCount": 17,
+      "totalLeads": 678,
+      "durationMs": 7573
+    },
+    {
+      "ranAt": "2026-06-27T21:37:29.125Z",
+      "county": "trumbull",
+      "countyDisplay": "Trumbull County, OH",
+      "sources": [
+        {
+          "name": "ListingsUS",
+          "found": 41,
+          "notes": "Found 41 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 43,
+      "duplicatesSkipped": 2,
+      "newLeadsCount": 25,
+      "totalLeads": 703,
+      "durationMs": 18416
+    },
+    {
+      "ranAt": "2026-06-29T14:38:19.485Z",
+      "county": "geauga",
+      "countyDisplay": "Geauga County, OH",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 0,
+          "notes": "Listing section not found"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 33,
+      "duplicatesSkipped": 18,
+      "newLeadsCount": 0,
+      "totalLeads": 703,
+      "durationMs": 2585
+    },
+    {
+      "ranAt": "2026-06-30T15:30:35.016Z",
+      "county": "geauga",
+      "countyDisplay": "Geauga County, OH",
+      "sources": [
+        {
+          "name": "Geauga News",
+          "found": 0,
+          "notes": "Listing section not found"
+        },
+        {
+          "name": "ListingsUS",
+          "found": 31,
+          "notes": "Found 31 business links"
+        },
+        {
+          "name": "BizYab",
+          "found": 2,
+          "notes": "Found 2 business listings"
+        }
+      ],
+      "totalCandidates": 33,
+      "duplicatesSkipped": 18,
+      "newLeadsCount": 0,
+      "totalLeads": 703,
+      "durationMs": 2157
+    }
+  ]
+}

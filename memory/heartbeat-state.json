@@ -1,0 +1,12 @@
+{
+  "lastChecks": {
+    "email": "2026-06-24T09:34:00-04:00",
+    "weather": "2026-06-19T11:10:00-04:00",
+    "calendar": "2026-06-22T11:00:00-04:00",
+    "cron": "2026-06-24T10:12:00-04:00"
+  },
+  "notes": {
+    "model-scout-weekly": "RESOLVED. Split into 2-phase: model-scout-fetch (Mon 9AM) + model-scout-analyze (Mon 9:15AM, pinned to deepseek-v4-pro). Both tested and working.",
+    "weather": "Search provider bot detection blocking weather queries"
+  }
+}

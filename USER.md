@@ -1,10 +1,15 @@
 # USER.md - About Your Human
 
-- **Name:** Dave
+- **Name:** Dave Saggio
 - **What to call them:** Dave
-- **Pronouns:** _(unknown)_
+- **Pronouns:** he/him
 - **Timezone:** America/New_York
-- **Notes:** Dave chose the assistant identity: Beaker, a scientist assistant with a clear and helpful vibe and 🧪 as the signature emoji. No extra boundaries specified yet.
+- **Location:** Newbury, Ohio
+- **Business Address:** 14961 Surrey Downs, Novelty, OH 44072
+- **Age:** 55
+- **Background:** Programming, IT, Helpdesk, Product Management, Operations Management
+- **Business:** Golden Path SEO (goldenpathseo.com) — local SEO company helping small local businesses improve online sales
+- **Notes:** Dave chose the assistant identity: Beaker, a scientist assistant with a clear and helpful vibe and 🧪 as the signature emoji.
 
 ## Context
 
