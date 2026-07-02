@@ -1,0 +1,140 @@
+﻿{
+    "tasks":  [
+                  {
+                      "id":  "task_p01",
+                      "subtasks":  [
+                                       {
+                                           "title":  "Check database backups",
+                                           "done":  false,
+                                           "id":  "sub_001"
+                                       },
+                                       {
+                                           "title":  "Verify file storage sync",
+                                           "done":  false,
+                                           "id":  "sub_002"
+                                       }
+                                   ],
+                      "title":  "Weekly Backup Check",
+                      "tags":  [
+                                   "devops",
+                                   "maintenance"
+                               ],
+                      "description":  "Verify all automated backups completed successfully",
+                      "status":  "permanent",
+                      "priority":  "high",
+                      "createdAt":  "2026-06-15T05:00:00.0000000-04:00"
+                  },
+                  {
+                      "id":  "task_p02",
+                      "subtasks":  [
+
+                                   ],
+                      "title":  "Review Analytics Dashboard",
+                      "tags":  [
+                                   "growth",
+                                   "analytics"
+                               ],
+                      "description":  "Check KPIs and identify trends or anomalies",
+                      "status":  "permanent",
+                      "priority":  "medium",
+                      "createdAt":  "2026-06-15T05:00:00.0000000-04:00"
+                  },
+                  {
+                      "id":  "task_001",
+                      "subtasks":  [
+                                       {
+                                           "title":  "Copy dashboard files to workspace",
+                                           "done":  true,
+                                           "id":  "sub_003"
+                                       },
+                                       {
+                                           "title":  "Create config and data files",
+                                           "done":  true,
+                                           "id":  "sub_004"
+                                       },
+                                       {
+                                           "title":  "Deploy to GitHub Pages",
+                                           "done":  false,
+                                           "id":  "sub_005"
+                                       },
+                                       {
+                                           "title":  "Set up webhook",
+                                           "done":  false,
+                                           "id":  "sub_006"
+                                       },
+                                       {
+                                           "title":  "Verify end-to-end flow",
+                                           "done":  false,
+                                           "id":  "sub_007"
+                                       }
+                                   ],
+                      "title":  "Set up Mission Control",
+                      "tags":  [
+                                   "system"
+                               ],
+                      "description":  "Install and configure the Mission Control dashboard for task management",
+                      "status":  "backlog",
+                      "priority":  "high",
+                      "createdAt":  "2026-07-02T07:00:00.0000000-04:00"
+                  },
+                  {
+                      "id":  "task_002",
+                      "subtasks":  [
+
+                                   ],
+                      "title":  "Review weekly performance report",
+                      "tags":  [
+                                   "seo",
+                                   "analytics"
+                               ],
+                      "description":  "Go through Google Analytics and Search Console data for the week",
+                      "status":  "backlog",
+                      "priority":  "medium",
+                      "createdAt":  "2026-07-01T05:00:00.0000000-04:00"
+                  },
+                  {
+                      "id":  "task_003",
+                      "subtasks":  [
+
+                                   ],
+                      "title":  "Create content calendar for July",
+                      "tags":  [
+                                   "content",
+                                   "seo"
+                               ],
+                      "description":  "Plan out blog posts and social media content for the month",
+                      "status":  "backlog",
+                      "priority":  "medium",
+                      "createdAt":  "2026-07-01T06:00:00.0000000-04:00"
+                  },
+                  {
+                      "id":  "task_004",
+                      "subtasks":  [
+                                       {
+                                           "title":  "Pull campaign metrics",
+                                           "done":  false,
+                                           "id":  "sub_008"
+                                       },
+                                       {
+                                           "title":  "Draft monthly report",
+                                           "done":  false,
+                                           "id":  "sub_009"
+                                       },
+                                       {
+                                           "title":  "Send report and schedule call",
+                                           "done":  false,
+                                           "id":  "sub_010"
+                                       }
+                                   ],
+                      "title":  "Follow up with Main Street Bakery",
+                      "tags":  [
+                                   "client",
+                                   "reporting"
+                               ],
+                      "description":  "Send monthly report and discuss next steps for their campaign",
+                      "status":  "backlog",
+                      "priority":  "high",
+                      "createdAt":  "2026-07-02T04:00:00.0000000-04:00"
+                  }
+              ]
+}

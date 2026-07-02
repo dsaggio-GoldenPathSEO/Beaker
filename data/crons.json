@@ -1,0 +1,31 @@
+﻿{
+    "crons":  [
+                  {
+                      "id":  "cron_001",
+                      "name":  "Morning Email Check",
+                      "lastRun":  null,
+                      "description":  "Check for urgent emails",
+                      "schedule":  "0 7,11 * * *",
+                      "lastStatus":  "ok",
+                      "enabled":  true
+                  },
+                  {
+                      "id":  "cron_002",
+                      "name":  "Lead Discovery",
+                      "lastRun":  null,
+                      "description":  "Discover new leads from web searches",
+                      "schedule":  "0 14 * * *",
+                      "lastStatus":  "ok",
+                      "enabled":  true
+                  },
+                  {
+                      "id":  "cron_003",
+                      "name":  "System Health Check",
+                      "lastRun":  null,
+                      "description":  "Check gateway and service status",
+                      "schedule":  "0 6 * * *",
+                      "lastStatus":  "ok",
+                      "enabled":  true
+                  }
+              ]
+}
